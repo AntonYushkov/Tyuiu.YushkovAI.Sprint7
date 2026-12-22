@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms</value></resheader>
+  <data name="labelDescription_YAI.Text" xml:space="preserve">
+    <value>Спринт 7. Вариант 6. Поликлиника
+Студент группы ПКТб-26-1 Юшков Антон Ильич
+
+Руководство по использованию
+При первом запуске уже загружены пять карт.
+Пример поиска
+ФИО: Иванова Мария Сергеевна
+Дата рождения: 14.03.1998
+Можно ввести часть фамилии и год. Esc сбросит поиск.
+
+Плюс добавляет пациента, карандаш открывает карту.
+Нажмите «Записать», затем на дискету.
+Меню — F10 или правая кнопка мыши на таблице.</value>
+  </data>
+  <data name="buttonBack_YAI.BackgroundImage" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Icons\ic_arrow_back_white_48dp.png;System.Drawing.Bitmap, System.Drawing.Common</value>
+  </data>
+</root>

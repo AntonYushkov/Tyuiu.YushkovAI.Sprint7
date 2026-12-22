@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms</value></resheader>
+  <data name="buttonEdit_YAI.BackgroundImage" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Icons\ic_create_white_48dp.png;System.Drawing.Bitmap, System.Drawing.Common</value>
+  </data>
+  <data name="buttonSave_YAI.BackgroundImage" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Icons\ic_save_white_48dp.png;System.Drawing.Bitmap, System.Drawing.Common</value>
+  </data>
+  <data name="buttonAdd_YAI.BackgroundImage" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Icons\ic_add_white_48dp.png;System.Drawing.Bitmap, System.Drawing.Common</value>
+  </data>
+  <data name="buttonGuide_YAI.BackgroundImage" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Icons\ic_help_outline_white_48dp.png;System.Drawing.Bitmap, System.Drawing.Common</value>
+  </data>
+  <data name="buttonSearch_YAI.BackgroundImage" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Icons\ic_search_white_48dp.png;System.Drawing.Bitmap, System.Drawing.Common</value>
+  </data>
+  <data name="buttonConfirm_YAI.BackgroundImage" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Icons\ic_check_circle_white_36dp.png;System.Drawing.Bitmap, System.Drawing.Common</value>
+  </data>
+</root>
