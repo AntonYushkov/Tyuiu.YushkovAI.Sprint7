@@ -14,9 +14,7 @@ namespace Tyuiu.YushkovAI.Sprint7.Project.V6.Lib
             reader.SetDelimiters(";");
             reader.TrimWhiteSpace = false;
             if (reader.ReadLine() != Header)
-            {
                 throw new InvalidDataException("Проверьте заголовок и порядок столбцов в CSV.");
-            }
 
             while (!reader.EndOfData)
             {
@@ -43,13 +41,9 @@ namespace Tyuiu.YushkovAI.Sprint7.Project.V6.Lib
                 Patient patient = new Patient
                 {
                     Number = number,
-                    LastName = fields[1],
-                    FirstName = fields[2],
-                    Patronymic = fields[3],
+                    LastName = fields[1], FirstName = fields[2], Patronymic = fields[3],
                     BirthDate = birthDate,
-                    Doctor = fields[5],
-                    Position = fields[6],
-                    Speciality = fields[7],
+                    Doctor = fields[5], Position = fields[6], Speciality = fields[7],
                     Diagnosis = fields[8],
                     Outpatient = fields[9] == "Да",
                     Days = days,
@@ -67,32 +61,20 @@ namespace Tyuiu.YushkovAI.Sprint7.Project.V6.Lib
         public string CheckPatient(Patient patient, List<Patient> patients, Patient? previous = null)
         {
             if (patient.Number < 1)
-            {
                 return "Номер карты должен быть положительным.";
-            }
             foreach (Patient item in patients)
             {
                 if (item != previous && item.Number == patient.Number)
-                {
                     return "Такой номер карты уже есть.";
-                }
             }
             if (string.IsNullOrWhiteSpace(patient.LastName) || string.IsNullOrWhiteSpace(patient.FirstName))
-            {
                 return "Заполните фамилию и имя пациента.";
-            }
             if (patient.BirthDate < new DateTime(1900, 1, 1) || patient.BirthDate.Date > DateTime.Today)
-            {
                 return "Укажите дату рождения с 01.01.1900 по сегодняшний день.";
-            }
             if (string.IsNullOrWhiteSpace(patient.Doctor) || string.IsNullOrWhiteSpace(patient.Diagnosis))
-            {
                 return "Заполните ФИО врача и диагноз.";
-            }
             if (patient.Days < 0)
-            {
                 return "Количество дней не может быть отрицательным.";
-            }
             return "";
         }
 
@@ -130,10 +112,7 @@ namespace Tyuiu.YushkovAI.Sprint7.Project.V6.Lib
             }
             finally
             {
-                if (File.Exists(temporary))
-                {
-                    File.Delete(temporary);
-                }
+                File.Delete(temporary);
             }
         }
 
@@ -145,22 +124,12 @@ namespace Tyuiu.YushkovAI.Sprint7.Project.V6.Lib
             string date = birthDate.Trim();
             foreach (Patient patient in patients)
             {
-                if (outpatient && !patient.Outpatient || registered && !patient.Registered)
-                {
+                if ((outpatient && !patient.Outpatient) || (registered && !patient.Registered))
                     continue;
-                }
 
                 string[] fields = GetFields(patient);
-                if (!fields[4].Contains(date))
-                {
-                    continue;
-                }
-
-                string text = string.Join(" ", fields);
-                if (text.Contains(query, StringComparison.OrdinalIgnoreCase))
-                {
+                if (fields[4].Contains(date) && string.Join(" ", fields).Contains(query, StringComparison.OrdinalIgnoreCase))
                     result.Add(patient);
-                }
             }
             return result;
         }
@@ -171,14 +140,8 @@ namespace Tyuiu.YushkovAI.Sprint7.Project.V6.Lib
             foreach (Patient patient in patients)
             {
                 int days = patient.Days;
-                if (stats.Count == 0 || days < stats.Minimum)
-                {
-                    stats.Minimum = days;
-                }
-                if (days > stats.Maximum)
-                {
-                    stats.Maximum = days;
-                }
+                stats.Minimum = stats.Count == 0 ? days : Math.Min(stats.Minimum, days);
+                stats.Maximum = Math.Max(stats.Maximum, days);
                 stats.Count++;
                 stats.Sum += days;
 
@@ -188,9 +151,7 @@ namespace Tyuiu.YushkovAI.Sprint7.Project.V6.Lib
                 else stats.Groups[3]++;
             }
             if (stats.Count > 0)
-            {
                 stats.Average = (double)stats.Sum / stats.Count;
-            }
             return stats;
         }
     }

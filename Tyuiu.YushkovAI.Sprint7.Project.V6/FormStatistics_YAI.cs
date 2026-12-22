@@ -26,11 +26,7 @@ namespace Tyuiu.YushkovAI.Sprint7.Project.V6
             int width = panelChart_YAI.ClientSize.Width;
             int height = panelChart_YAI.ClientSize.Height;
             int step = height / labels.Length;
-            int maximum = 1;
-            foreach (int count in statistics.Groups)
-            {
-                maximum = Math.Max(maximum, count);
-            }
+            int maximum = Math.Max(1, statistics.Groups.Max());
 
             for (int i = 0; i < labels.Length; i++)
             {

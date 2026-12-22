@@ -22,4 +22,7 @@
   <data name="buttonConfirm_YAI.BackgroundImage" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Icons\ic_check_circle_white_36dp.png;System.Drawing.Bitmap, System.Drawing.Common</value>
   </data>
+  <data name="$this.Icon" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Icons\Clinic.ico;System.Drawing.Icon, System.Drawing.Common</value>
+  </data>
 </root>
