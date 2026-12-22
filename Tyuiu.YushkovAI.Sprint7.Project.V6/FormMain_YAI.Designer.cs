@@ -154,7 +154,7 @@
             labelSearch_YAI.Size = new Size(368, 29);
             labelSearch_YAI.Text = "Введите ФИО пациента:";
             labelSearch_YAI.Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right;
-            labelSearch_YAI.Cursor = Cursors.IBeam;
+            labelSearch_YAI.Cursor = Cursors.Hand;
             labelSearch_YAI.Click += labelFilter_YAI_Click;
             toolTipHelp_YAI.SetToolTip(labelSearch_YAI, "Введите часть ФИО, диагноза или другого поля");
 
@@ -168,7 +168,7 @@
             textBoxSearch_YAI.ForeColor = Color.White;
             textBoxSearch_YAI.Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right;
             toolTipHelp_YAI.SetToolTip(textBoxSearch_YAI, "Введите часть ФИО, диагноза или другого поля");
-            textBoxSearch_YAI.Cursor = Cursors.IBeam;
+            textBoxSearch_YAI.Cursor = Cursors.Arrow;
             textBoxSearch_YAI.GotFocus += textBoxFilter_YAI_FocusChanged;
             textBoxSearch_YAI.LostFocus += textBoxFilter_YAI_FocusChanged;
             textBoxSearch_YAI.TextChanged += filter_YAI_Changed;
@@ -179,7 +179,7 @@
             labelDate_YAI.Size = new Size(371, 29);
             labelDate_YAI.Text = "Введите дату рождения пациента:";
             labelDate_YAI.Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right;
-            labelDate_YAI.Cursor = Cursors.IBeam;
+            labelDate_YAI.Cursor = Cursors.Hand;
             labelDate_YAI.Click += labelFilter_YAI_Click;
             toolTipHelp_YAI.SetToolTip(labelDate_YAI, "Введите дату или её часть, например 1998");
 
@@ -193,7 +193,7 @@
             textBoxDate_YAI.ForeColor = Color.White;
             textBoxDate_YAI.Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right;
             toolTipHelp_YAI.SetToolTip(textBoxDate_YAI, "Введите дату или её часть, например 1998");
-            textBoxDate_YAI.Cursor = Cursors.IBeam;
+            textBoxDate_YAI.Cursor = Cursors.Arrow;
             textBoxDate_YAI.GotFocus += textBoxFilter_YAI_FocusChanged;
             textBoxDate_YAI.LostFocus += textBoxFilter_YAI_FocusChanged;
             textBoxDate_YAI.TextChanged += filter_YAI_Changed;

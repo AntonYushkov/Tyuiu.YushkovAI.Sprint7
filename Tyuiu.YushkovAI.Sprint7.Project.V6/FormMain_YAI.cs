@@ -188,6 +188,7 @@ namespace Tyuiu.YushkovAI.Sprint7.Project.V6
         private void textBoxFilter_YAI_FocusChanged(object? sender, EventArgs e)
         {
             TextBox field = (TextBox)sender!;
+            field.Cursor = field.Focused ? Cursors.IBeam : Cursors.Arrow;
             field.BackColor = field.Focused ? Color.White : Color.Gray;
             field.ForeColor = field.Focused ? Color.Black : Color.White;
         }
