@@ -41,7 +41,7 @@
             buttonBack_YAI.AccessibleName = "Назад";
             buttonBack_YAI.Location = new Point(718, 368);
             buttonBack_YAI.Size = new Size(70, 70);
-            buttonBack_YAI.BackgroundImage = (Image)resources.GetObject("buttonBack_YAI.BackgroundImage")!;
+            buttonBack_YAI.BackgroundImage = (Image)resources.GetObject("buttonBack_YAI.BackgroundImage");
             buttonBack_YAI.BackgroundImageLayout = ImageLayout.Center;
             buttonBack_YAI.BackColor = Color.Transparent;
             buttonBack_YAI.ForeColor = Color.White;

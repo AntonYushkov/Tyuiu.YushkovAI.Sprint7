@@ -115,5 +115,10 @@ namespace Tyuiu.YushkovAI.Sprint7.Project.V6
             Result = patient;
             DialogResult = DialogResult.OK;
         }
+
+        private void buttonCancel_YAI_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }

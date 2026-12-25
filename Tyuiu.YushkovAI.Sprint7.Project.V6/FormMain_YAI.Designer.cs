@@ -95,7 +95,7 @@
             buttonEdit_YAI.Size = new Size(70, 70);
             buttonEdit_YAI.AccessibleName = "Изменить карту пациента";
             toolTipHelp_YAI.SetToolTip(buttonEdit_YAI, "Изменить карту пациента");
-            buttonEdit_YAI.BackgroundImage = (Image)resources.GetObject("buttonEdit_YAI.BackgroundImage")!;
+            buttonEdit_YAI.BackgroundImage = (Image)resources.GetObject("buttonEdit_YAI.BackgroundImage");
             buttonEdit_YAI.BackgroundImageLayout = ImageLayout.Center;
             buttonEdit_YAI.FlatAppearance.BorderSize = 0;
             buttonEdit_YAI.FlatStyle = FlatStyle.Flat;
@@ -106,7 +106,7 @@
             buttonSave_YAI.Size = new Size(70, 70);
             buttonSave_YAI.AccessibleName = "Сохранить список пациентов";
             toolTipHelp_YAI.SetToolTip(buttonSave_YAI, "Сохранить список пациентов");
-            buttonSave_YAI.BackgroundImage = (Image)resources.GetObject("buttonSave_YAI.BackgroundImage")!;
+            buttonSave_YAI.BackgroundImage = (Image)resources.GetObject("buttonSave_YAI.BackgroundImage");
             buttonSave_YAI.BackgroundImageLayout = ImageLayout.Center;
             buttonSave_YAI.FlatAppearance.BorderSize = 0;
             buttonSave_YAI.FlatStyle = FlatStyle.Flat;
@@ -117,7 +117,7 @@
             buttonAdd_YAI.Size = new Size(70, 70);
             buttonAdd_YAI.AccessibleName = "Добавить пациента";
             toolTipHelp_YAI.SetToolTip(buttonAdd_YAI, "Добавить пациента");
-            buttonAdd_YAI.BackgroundImage = (Image)resources.GetObject("buttonAdd_YAI.BackgroundImage")!;
+            buttonAdd_YAI.BackgroundImage = (Image)resources.GetObject("buttonAdd_YAI.BackgroundImage");
             buttonAdd_YAI.BackgroundImageLayout = ImageLayout.Center;
             buttonAdd_YAI.FlatAppearance.BorderSize = 0;
             buttonAdd_YAI.FlatStyle = FlatStyle.Flat;
@@ -128,7 +128,7 @@
             buttonGuide_YAI.Size = new Size(70, 70);
             buttonGuide_YAI.AccessibleName = "Справка";
             toolTipHelp_YAI.SetToolTip(buttonGuide_YAI, "Как пользоваться программой (F1)");
-            buttonGuide_YAI.BackgroundImage = (Image)resources.GetObject("buttonGuide_YAI.BackgroundImage")!;
+            buttonGuide_YAI.BackgroundImage = (Image)resources.GetObject("buttonGuide_YAI.BackgroundImage");
             buttonGuide_YAI.BackgroundImageLayout = ImageLayout.Center;
             buttonGuide_YAI.FlatAppearance.BorderSize = 0;
             buttonGuide_YAI.FlatStyle = FlatStyle.Flat;
@@ -220,7 +220,7 @@
             buttonSearch_YAI.Size = new Size(63, 61);
             buttonSearch_YAI.AccessibleName = "Найти пациента";
             toolTipHelp_YAI.SetToolTip(buttonSearch_YAI, "Найти пациента");
-            buttonSearch_YAI.BackgroundImage = (Image)resources.GetObject("buttonSearch_YAI.BackgroundImage")!;
+            buttonSearch_YAI.BackgroundImage = (Image)resources.GetObject("buttonSearch_YAI.BackgroundImage");
             buttonSearch_YAI.BackgroundImageLayout = ImageLayout.Center;
             buttonSearch_YAI.FlatAppearance.BorderSize = 0;
             buttonSearch_YAI.FlatStyle = FlatStyle.Flat;
@@ -277,7 +277,7 @@
             buttonConfirm_YAI.Size = new Size(51, 50);
             buttonConfirm_YAI.AccessibleName = "Записать изменения в файл";
             toolTipHelp_YAI.SetToolTip(buttonConfirm_YAI, "Записать изменения в файл");
-            buttonConfirm_YAI.BackgroundImage = (Image)resources.GetObject("buttonConfirm_YAI.BackgroundImage")!;
+            buttonConfirm_YAI.BackgroundImage = (Image)resources.GetObject("buttonConfirm_YAI.BackgroundImage");
             buttonConfirm_YAI.BackgroundImageLayout = ImageLayout.Center;
             buttonConfirm_YAI.FlatAppearance.BorderSize = 0;
             buttonConfirm_YAI.FlatStyle = FlatStyle.Flat;
@@ -301,7 +301,7 @@
             Controls.Add(panelTop_YAI);
             ContextMenuStrip = contextMenuMain_YAI;
             MinimumSize = new Size(814, 450);
-            Icon = (Icon)resources.GetObject("$this.Icon")!;
+            Icon = (Icon)resources.GetObject("$this.Icon");
             Name = "FormMain_YAI";
             Text = "Поликлиника";
             StartPosition = FormStartPosition.CenterScreen;
