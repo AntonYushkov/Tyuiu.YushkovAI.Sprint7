@@ -9,6 +9,5 @@
   </PropertyGroup>
   <ItemGroup>
     <ProjectReference Include="..\Tyuiu.YushkovAI.Sprint7.Project.V6.Lib\Tyuiu.YushkovAI.Sprint7.Project.V6.Lib.csproj" />
-    <None Update="Patients.csv" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
   </ItemGroup>
 </Project>

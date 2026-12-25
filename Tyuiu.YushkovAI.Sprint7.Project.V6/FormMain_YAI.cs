@@ -12,10 +12,6 @@ namespace Tyuiu.YushkovAI.Sprint7.Project.V6
         }
 
         private readonly DataService ds = new DataService();
-        private readonly string samplePath = Path.Combine(AppContext.BaseDirectory, "Patients.csv");
-        private readonly string defaultPath = Path.Combine(
-            Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),
-            "Tyuiu.YushkovAI.Sprint7", "Patients.csv");
 
         private List<Patient> patients = new List<Patient>();
         private List<Patient> filteredPatients = new List<Patient>();
@@ -40,7 +36,6 @@ namespace Tyuiu.YushkovAI.Sprint7.Project.V6
             menuSaveAs_YAI.ShortcutKeys = Keys.Control | Keys.Shift | Keys.S;
             menuSaveAs_YAI.Click += buttonSave_YAI_Click;
             file.DropDownItems.Add(menuSaveAs_YAI);
-            file.DropDownItems.Add("Открыть учебный пример", null, buttonSample_YAI_Click);
             file.DropDownItems.Add("Выход", null, buttonExit_YAI_Click);
             menu.Add(file);
 
@@ -100,7 +95,7 @@ namespace Tyuiu.YushkovAI.Sprint7.Project.V6
 
         private void FormMain_YAI_Load(object? sender, EventArgs e)
         {
-            LoadFile(File.Exists(defaultPath) ? defaultPath : samplePath);
+            ShowPatients();
             ActiveControl = textBoxSearch_YAI;
         }
 
@@ -154,7 +149,7 @@ namespace Tyuiu.YushkovAI.Sprint7.Project.V6
         private void UpdateTitle()
         {
             Text = "Поликлиника" + (changed ? " *" : "");
-            if (currentPath != "" && !currentPath.Equals(samplePath, StringComparison.OrdinalIgnoreCase))
+            if (currentPath != "")
                 Text += " — " + currentPath;
         }
 
@@ -282,27 +277,15 @@ namespace Tyuiu.YushkovAI.Sprint7.Project.V6
         private bool SaveFile(bool choosePath)
         {
             string path = currentPath;
-            if (path == "" || path.Equals(samplePath, StringComparison.OrdinalIgnoreCase))
+            if (path == "" || choosePath)
             {
-                choosePath = choosePath || File.Exists(defaultPath);
-                path = defaultPath;
-            }
-            if (choosePath)
-            {
-                saveFileDialogPatients_YAI.FileName = Path.GetFileName(path);
+                saveFileDialogPatients_YAI.FileName = path == "" ? "Patients.csv" : Path.GetFileName(path);
                 if (saveFileDialogPatients_YAI.ShowDialog(this) != DialogResult.OK)
                     return false;
                 path = saveFileDialogPatients_YAI.FileName;
-                if (path.Equals(samplePath, StringComparison.OrdinalIgnoreCase))
-                {
-                    MessageBox.Show(this, "Выберите другое имя, чтобы сохранить учебный пример.", "Сохранение");
-                    return false;
-                }
             }
             try
             {
-                if (path == defaultPath)
-                    Directory.CreateDirectory(Path.GetDirectoryName(defaultPath)!);
                 ds.SavePatients(path, patients);
                 currentPath = path;
                 changed = false;
@@ -330,12 +313,6 @@ namespace Tyuiu.YushkovAI.Sprint7.Project.V6
         {
             if (openFileDialogPatients_YAI.ShowDialog(this) == DialogResult.OK && CanCloseFile())
                 LoadFile(openFileDialogPatients_YAI.FileName);
-        }
-
-        private void buttonSample_YAI_Click(object? sender, EventArgs e)
-        {
-            if (CanCloseFile())
-                LoadFile(samplePath);
         }
 
         private void buttonSave_YAI_Click(object? sender, EventArgs e)

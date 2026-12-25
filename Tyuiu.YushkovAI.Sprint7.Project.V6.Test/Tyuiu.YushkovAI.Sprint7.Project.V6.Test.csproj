@@ -10,7 +10,7 @@
     <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.12.0" />
     <PackageReference Include="MSTest.TestAdapter" Version="3.6.4" />
     <PackageReference Include="MSTest.TestFramework" Version="3.6.4" />
-    <None Include="..\Tyuiu.YushkovAI.Sprint7.Project.V6\Patients.csv" Link="Patients.csv" CopyToOutputDirectory="Always" />
+    <None Include="..\Data\Patients.csv" Link="Patients.csv" CopyToOutputDirectory="Always" />
     <ProjectReference Include="..\Tyuiu.YushkovAI.Sprint7.Project.V6.Lib\Tyuiu.YushkovAI.Sprint7.Project.V6.Lib.csproj" />
   </ItemGroup>
 </Project>
